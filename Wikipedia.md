@@ -1,0 +1,18 @@
+# Wikipedia
+
+1. [SQL](https://en.wikipedia.org/wiki/SQL)
+1. [MySQL](https://en.wikipedia.org/wiki/MySQL)
+1. [Oracle Database](https://en.wikipedia.org/wiki/Oracle_Database)
+1. [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
+1. [PostgreSQL](https://en.wikipedia.org/wiki/PostgreSQL)
+1. [IBM Db2](https://en.wikipedia.org/wiki/IBM_Db2)
+1. [Firebase](https://en.wikipedia.org/wiki/Firebase)
+1. [Relational database](https://en.wikipedia.org/wiki/Relational_database)
+1. [Relational database management system](https://en.wikipedia.org/wiki/Relational_database_management_system)
+1. [List of relational database management systems](https://en.wikipedia.org/wiki/List_of_relational_database_management_systems)
+1. [Comparison of relational database management systems](https://en.wikipedia.org/wiki/Comparison_of_relational_database_management_systems)
+1. [Object database](https://en.wikipedia.org/wiki/Object_database)
+1. [Object-relational database](https://en.wikipedia.org/wiki/Object-relational_database)
+1. [Comparison of object database management systems](https://en.wikipedia.org/wiki/Comparison_of_object_database_management_systems)
+1. [Mobile database](https://en.wikipedia.org/wiki/Mobile_database)
+1. [Real-time database](https://en.wikipedia.org/wiki/Real-time_database)
