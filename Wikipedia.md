@@ -1,5 +1,7 @@
 # Wikipedia
 
+1. [Database](https://en.wikipedia.org/wiki/Database)
+1. [Outline of databases](https://en.wikipedia.org/wiki/Outline_of_databases)
 1. [SQL](https://en.wikipedia.org/wiki/SQL)
 1. [NoSQL](https://en.wikipedia.org/wiki/NoSQL)
 1. [MySQL](https://en.wikipedia.org/wiki/MySQL)
