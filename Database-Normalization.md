@@ -20,3 +20,5 @@
 1. [What is Normalization? 1NF, 2NF, 3NF & BCNF with Examples](https://www.guru99.com/database-normalization.html)
 1. [Database Normalization Basics](https://www.lifewire.com/database-normalization-basics-1019735)
 1. [Database Normalization: A Step-By-Step-Guide With Examples](https://www.databasestar.com/database-normalization/)
+1. [Database Normalization](https://www.tutorialride.com/dbms/database-normalization.htm)
+1. [Database normalization Rules](https://www.w3schools.in/dbms/database-normalization/)
