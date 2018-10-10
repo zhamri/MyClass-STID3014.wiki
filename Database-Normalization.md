@@ -17,28 +17,24 @@ A delete anomaly occurs when we want to delete data from the table, but we end u
 ### What Are The Normal Forms?
 The process of normalization involves applying rules to a set of data. Each of these rules transform the data to a certain structure, called a normal form.
 
-#### First Normal Form (1NF)
->A table is not in first normal form if it is keeping multiple values for a piece of information.
+#### 0. Unnormalized Form (UNF)
+>A table that contains one or more repeating groups.
 
->If a table is not in first normal form, remove the multivalued information from the table. Create a new table with that information and the primary key of the original table.
+#### 1. First Normal Form (1NF)
+>A relation in which the intersection of each row and column contains one and only one value.
 
-#### Second Normal Form (2NF)
-> A table is in second normal form if it is in first normal form AND we need ALL the fields in the key to determine the values of the non–key fields.
+>This can be done after removing repeating group.
 
->If a table is not in second normal form, remove those non–key fields that are not dependent on the whole of the primary key. Create another table with these fields and the part of the primary key on which they do depend.
+#### 2. Second Normal Form (2NF)
+>A relation that is in First Normal Form and every non-primary-key attribute is fully functionally dependent on the primary key.
 
-#### Third Normal Form (3NF)
->A table is in third normal form if it is in second normal form AND no non–key fields depend on a field(s) that is not the primary key.
+>This can be done after removing partial dependencies.
 
->If a table is not in third normal form, remove the non–key fields that are de- pendent on a field(s) that is not the primary key. Create another table with this field(s) and the field on which it does depend.
+#### 3. Third Normal Form (3NF)
+>A relation that is in First and Second Normal Form and in which no non-primary-key attribute is transitively dependent on the primary
+key.
 
-##### simple quotation
->"A table is based on the key, the whole key, and nothing but the key"
-
-Just remembering this simple quotation can help you ensure all your tables are normalized to third normal form.
-
-#### Boyce–Codd Normal Form (BCNF)
->A table is in Boyce–Codd normal form if every determinant could be a primary key.
+>This can be done after removing transitive dependencies.
 
 ---
 ## YouTube Videos
