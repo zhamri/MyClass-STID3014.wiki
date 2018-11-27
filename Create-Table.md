@@ -32,7 +32,7 @@ CREATE TABLE Supervision (
     FOREIGN KEY (SupervisorId) REFERENCES Supervisor(Id)
 );
 ```
-## Insert Records
+## Add Records
 
 ```sql
 INSERT INTO student (id, name, session, program, state, email, phone, code)
