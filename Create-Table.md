@@ -6,11 +6,11 @@ CREATE TABLE Student (
     Name varchar(255) NOT NULL,
     Address varchar(255),
     State varchar(20),
-	Email varchar(30),
-	Phone varchar(30),
-	Program varchar(3),
-	Code varchar(8),
-	Session varchar(4),
+    Email varchar(30),
+    Phone varchar(30),
+    Program varchar(3),
+    Code varchar(8),
+    Session varchar(4),
     PRIMARY KEY (StudentID)
 );
 ```
